@@ -1,6 +1,6 @@
 # DSA from Scratch with Python
 
-A simple, step-by-step path to learn Data Structures and Algorithms starting from Python basics.
+A clean, step-by-step path to learn Data Structures and Algorithms starting from Python basics.
 Made for students and absolute beginners.
 
 ## How to use this repo
@@ -8,8 +8,28 @@ Made for students and absolute beginners.
 1. Start from folder `01-python-basics`
 2. Go through each folder in order
 3. Read the README in every folder first
-4. Run the Python files and try the practice problems
-5. Write your own solutions before looking at the code
+4. Open the Python file and read the comments carefully
+5. Run the code and try the practice problems
+6. Use the **AI Prompt** given at the bottom of every file
+
+### How to use the AI Prompt
+
+Every code file has a section like this at the bottom:
+
+```
+# ====================== AI PROMPT ======================
+# Copy the prompt below and paste it to any AI (ChatGPT, Claude, Grok, etc.)
+# =======================================================
+```
+
+Just copy that prompt and paste it to any AI. It will give you:
+- Clear explanation of the code
+- Time & space complexity
+- Common mistakes
+- Extra practice problems
+- How to modify the code for different cases
+
+This makes learning much smoother.
 
 ## Learning Path
 
@@ -32,17 +52,9 @@ Made for students and absolute beginners.
 - Python 3.8 or higher
 - Any code editor (VS Code recommended)
 
-Just clone the repo and start coding.
-
 ```bash
 git clone https://github.com/sairambn/dsa.git
 cd dsa
 ```
-
-## Notes
-
-- Every folder has clear explanations + working code
-- Focus is on understanding, not just memorizing
-- Practice problems are included in most folders
 
 Happy learning.

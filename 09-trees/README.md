@@ -12,3 +12,5 @@
 |---------------------------|----------------------------|
 | `01_tree_node.py`         | Creating a simple tree     |
 | `02_traversal.py`         | Inorder, Preorder, Postorder |
+
+Use the AI Prompt in every file.

@@ -14,3 +14,5 @@
 |-----------------------|-------------------|
 | `01_linear_search.py` | Linear search     |
 | `02_binary_search.py` | Binary search     |
+
+Use the AI Prompt in every file.

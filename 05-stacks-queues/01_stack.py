@@ -1,4 +1,7 @@
-# Stack implementation using list
+# ============================================================
+# File: 01_stack.py
+# Topic: Stack implementation using Python list
+# ============================================================
 
 class Stack:
     def __init__(self):
@@ -31,3 +34,18 @@ s.push(30)
 print("Top:", s.peek())
 print("Popped:", s.pop())
 print("Size:", s.size())
+
+
+# ====================== AI PROMPT ======================
+# Copy the prompt below and paste it to any AI
+# =======================================================
+"""
+Explain Stack data structure using the code in 01_stack.py.
+
+Also cover:
+1. What is LIFO?
+2. Real life examples of stack
+3. Time complexity of push, pop, peek
+4. Common interview problems that use stack
+5. Difference between stack and array
+"""

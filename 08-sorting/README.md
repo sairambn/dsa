@@ -15,3 +15,5 @@
 | `01_bubble_sort.py`     | Bubble Sort      |
 | `02_selection_sort.py`  | Selection Sort   |
 | `03_insertion_sort.py`  | Insertion Sort   |
+
+Use the AI Prompt in every file.

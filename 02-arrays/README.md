@@ -21,4 +21,4 @@ In Python we use lists as arrays.
 | `04_two_sum.py`         | Simple two pointer problem   |
 | `05_prefix_sum.py`      | Prefix sum introduction      |
 
-Practice each file thoroughly before moving to the next folder.
+Use the AI Prompt at the bottom of every file for better understanding.

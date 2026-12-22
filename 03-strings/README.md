@@ -17,3 +17,5 @@ Strings are sequences of characters. Many interview questions use strings.
 | `02_palindrome.py`    | Check palindrome      |
 | `03_frequency.py`     | Character frequency   |
 | `04_anagram.py`       | Check anagram         |
+
+Use the AI Prompt in every file.

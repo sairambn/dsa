@@ -1,3 +1,8 @@
+# ============================================================
+# File: 02_traversal.py
+# Topic: Tree Traversals (Inorder, Preorder, Postorder)
+# ============================================================
+
 class TreeNode:
     def __init__(self, data):
         self.data = data
@@ -36,3 +41,19 @@ preorder(root)
 print("\nPostorder:")
 postorder(root)
 print()
+
+
+# ====================== AI PROMPT ======================
+# Copy the prompt below and paste it to any AI
+# =======================================================
+"""
+Explain the three tree traversals: Inorder, Preorder and Postorder.
+Use the code in 02_traversal.py.
+
+Also explain:
+1. Order of visiting nodes in each traversal
+2. Which traversal gives sorted order in a BST?
+3. How to do these traversals iteratively (using stack)
+4. Time and space complexity
+5. Level order traversal (BFS) explanation
+"""

@@ -7,10 +7,6 @@ A linked list is a linear data structure where each element points to the next.
 - Dynamic size
 - Easy insertion and deletion (once you have the node)
 
-## Types we will cover
-
-- Singly Linked List
-
 ## Files
 
 | File                        | Concept                      |
@@ -20,3 +16,5 @@ A linked list is a linear data structure where each element points to the next.
 | `03_insert_at_end.py`       | Insert at end                |
 | `04_insert_at_beginning.py` | Insert at beginning          |
 | `05_delete_node.py`         | Delete a node                |
+
+Use the AI Prompt in every file.
