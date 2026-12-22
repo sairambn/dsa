@@ -89,6 +89,4 @@ If you find any mistake or want to add more problems, feel free to open an issue
 
 ---
 
-Happy Learning.
-
-Made with care for students who want to build real understanding.
+Happy Learning :)
