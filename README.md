@@ -1,2 +1,48 @@
-# dsa
-Learn Data Structures and Algorithms from scratch using Python. Step by step guide for students and beginners.
+# DSA from Scratch with Python
+
+A simple, step-by-step path to learn Data Structures and Algorithms starting from Python basics.
+Made for students and absolute beginners.
+
+## How to use this repo
+
+1. Start from folder `01-python-basics`
+2. Go through each folder in order
+3. Read the README in every folder first
+4. Run the Python files and try the practice problems
+5. Write your own solutions before looking at the code
+
+## Learning Path
+
+| Order | Topic                        | Folder                  |
+|-------|------------------------------|-------------------------|
+| 1     | Python Basics for DSA        | `01-python-basics`      |
+| 2     | Arrays & Lists               | `02-arrays`             |
+| 3     | Strings                      | `03-strings`            |
+| 4     | Linked Lists                 | `04-linked-lists`       |
+| 5     | Stacks & Queues              | `05-stacks-queues`      |
+| 6     | Recursion                    | `06-recursion`          |
+| 7     | Searching                    | `07-searching`          |
+| 8     | Sorting                      | `08-sorting`            |
+| 9     | Trees                        | `09-trees`              |
+| 10    | Graphs                       | `10-graphs`             |
+| 11    | Dynamic Programming (Intro)  | `11-dynamic-programming`|
+
+## Requirements
+
+- Python 3.8 or higher
+- Any code editor (VS Code recommended)
+
+Just clone the repo and start coding.
+
+```bash
+git clone https://github.com/sairambn/dsa.git
+cd dsa
+```
+
+## Notes
+
+- Every folder has clear explanations + working code
+- Focus is on understanding, not just memorizing
+- Practice problems are included in most folders
+
+Happy learning.
