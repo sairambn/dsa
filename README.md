@@ -2,7 +2,7 @@
 
 # DSA from Scratch with Python
 
-A clean, structured, and practical path to learn **Data Structures and Algorithms** starting from absolute Python basics.
+A clean, structured path to master **Data Structures and Algorithms** — built while transitioning from teaching into software engineering.
 
 [![CI](https://github.com/sairambn/dsa/actions/workflows/python-ci.yml/badge.svg)](https://github.com/sairambn/dsa/actions/workflows/python-ci.yml)
 ![Modules](https://img.shields.io/badge/Modules-11-11151b?style=flat-square)
@@ -11,17 +11,27 @@ A clean, structured, and practical path to learn **Data Structures and Algorithm
 
 </div>
 
-Built for students and beginners who want to understand concepts deeply instead of just memorizing code.
+I am currently an Assistant Professor (AIML) at Jeppiaar Engineering College, and I am actively transitioning into a full-time software engineering role.  
+This repository is part of that journey — I am rebuilding my fundamentals properly and documenting everything so that students can learn along with me.
 
 ---
 
-## Why this repo?
+## Why this repo exists
 
-- Starts from zero (Python basics)
-- Step-by-step progression across 11 modules
-- Clean and readable code with proper comments
-- Every file has a ready-to-use **AI Prompt** so you can learn faster with any AI
-- Focus on understanding + practice
+- I am preparing for software engineering roles (targeting strong product companies)
+- Instead of just solving problems randomly, I am building a structured path from absolute basics
+- Everything here is written the way I wish someone had explained it to me when I started
+- Students from my college can follow the same path and stay consistent
+
+---
+
+## What you will find here
+
+- Starts from zero (Python basics needed for DSA)
+- Clear step-by-step progression across 11 modules
+- Clean, readable code with proper comments
+- Every file has a ready-to-use **AI Prompt** so you can learn faster
+- Focus on understanding + practice (not just memorizing solutions)
 - Covers the most common interview patterns
 
 ---
@@ -29,7 +39,7 @@ Built for students and beginners who want to understand concepts deeply instead 
 ## How to use this repository
 
 1. Start from folder `01-python-basics`
-2. Go through folders **in order**
+2. Go through the folders **in order**
 3. Read the `README.md` inside every folder first
 4. Open the `.py` file and read the comments carefully
 5. Run the code yourself
@@ -68,10 +78,17 @@ Just copy that entire prompt and paste it. The AI will explain the concept, comp
 
 ---
 
+## Student Coding Profiles
+
+Tracking LeetCode + GitHub profiles of AIML students:  
+→ [`student-profiles/`](./student-profiles)
+
+---
+
 ## Requirements
 
 - Python 3.8 or higher
-- Any code editor (VS Code is recommended)
+- Any code editor (VS Code recommended)
 
 ```bash
 git clone https://github.com/sairambn/dsa.git
@@ -92,9 +109,14 @@ See also: [`LEARNING_TIPS.md`](./LEARNING_TIPS.md)
 
 ---
 
-## Contributing
+## About me
 
-If you find any mistake or want to add more problems, feel free to open an issue or pull request.
+I am Sairam BN — currently teaching AIML and preparing for a career in software engineering.  
+This repo is both my personal practice ground and a resource I share with my students.
+
+If you are also transitioning into tech or preparing for interviews, feel free to star the repo and follow along.
+
+---
 
 ## License
 
